@@ -78,3 +78,4 @@ python predict.py <путь_к_изображению_или_папке> - пр�
 
 python setka_res.py - сборка сетки 
 
+Примеры можно посмотреть в в файлах img.png и figure_14_grid.png
